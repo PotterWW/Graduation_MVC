@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>รายชื่อนักศึกษา</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>📘 รายชื่อนักศึกษา</h1>
+
+        <ul>
+          {% for s in students %}
+          <li>
+            {{ s.first_name }} {{ s.last_name }}
+            <a class="button" href="/evaluate/{{ s.student_id }}">ประเมิน</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>

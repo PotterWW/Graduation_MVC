@@ -1,0 +1,18 @@
+[
+  {
+    "student_id": "64001",
+    "first_name": "Somchai",
+    "last_name": "Jaidee",
+    "department": "Computer Science",
+    "faculty": "Science",
+    "status": "กำลังเรียน"
+  },
+  {
+    "student_id": "64002",
+    "first_name": "Suda",
+    "last_name": "Dee",
+    "department": "Computer Science",
+    "faculty": "Science",
+    "status": "กำลังเรียน"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "project_id": "P001",
+    "student_id": "64001",
+    "project_status": "ผ่าน"
+  },
+  {
+    "project_id": "P002",
+    "student_id": "64002",
+    "project_status": "ไม่ผ่าน"
+  }
+]

@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>ผลลัพธ์</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h2>📌 ผลการบันทึก</h2>
+        <p class="pass">{{ result }}</p>
+
+        <a class="button" href="/">กลับหน้าหลัก</a>
+      </div>
+    </div>
+  </body>
+</html>

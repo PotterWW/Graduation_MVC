@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>ประเมินผล</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h2>📊 ผลการประเมิน</h2>
+
+        <table>
+          <tr>
+            <td>ชื่อ</td>
+            <td>{{ student.first_name }} {{ student.last_name }}</td>
+          </tr>
+          <tr>
+            <td>หน่วยกิต</td>
+            <td>{{ credit.total_credits }}</td>
+          </tr>
+          <tr>
+            <td>โครงงาน</td>
+            <td>{{ project.project_status }}</td>
+          </tr>
+        </table>
+
+        {% if can_graduate %}
+        <p class="pass">✔ สามารถจบการศึกษาได้</p>
+        {% else %}
+        <p class="fail">✘ ยังไม่ผ่านเกณฑ์</p>
+        {% endif %}
+
+        <form method="post" action="/save">
+          <input
+            type="hidden"
+            name="student_id"
+            value="{{ student.student_id }}"
+          />
+          <input
+            type="hidden"
+            name="can_graduate"
+            value="{{ 'true' if can_graduate else 'false' }}"
+          />
+          <button type="submit">บันทึกผล</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
